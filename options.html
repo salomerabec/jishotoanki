@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paramètres AnkiConnect</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 15px;
+      background-color: var(--in-content-page-background, #f9f9fa);
+      color: var(--in-content-text-color, #0c0c0d);
+    }
+
+    h2 {
+      font-size: 1.2em;
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    input {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 6px 10px;
+      border: none;
+      background-color: #0a84ff;
+      color: white;
+      border-radius: 4px;
+      font-size: 0.9em;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0060df;
+    }
+
+    #status {
+      margin-top: 10px;
+      color: #0a84ff;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <h2>⚙️ Paramètres Jisho → Anki</h2>
+
+  <label for="deck">Nom du deck :</label>
+  <input id="deck" placeholder="Ex: Japonais">
+
+  <label for="model">Type de note :</label>
+  <input id="model" placeholder="Ex: Basic">
+
+  <label for="front">Nom du champ recto :</label>
+  <input id="front" placeholder="Ex: Front">
+
+  <label for="back">Nom du champ verso :</label>
+  <input id="back" placeholder="Ex: Back">
+
+  <button id="save">💾 Sauvegarder</button>
+  <p id="status"></p>
+
+  <script src="options.js"></script>
+</body>
+</html>

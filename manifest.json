@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Jisho → Anki (prototype)",
+  "version": "0.1",
+  "description": "Sélectionner un mot, voir la définition Jisho et l'envoyer à Anki via AnkiConnect.",
+  "permissions": ["contextMenus", "storage", "tabs", "*://jisho.org/*", "http://127.0.0.1/*"],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "browser_action": {
+      "default_popup": "popup.html",
+    "default_title": "Jisho → Anki"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ],
+
+  "options_ui": {
+  "page": "options.html",
+  "browser_style": true
+}
+}
+
+

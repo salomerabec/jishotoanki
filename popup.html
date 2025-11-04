@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paramètres Jisho → Anki</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>⚙️ Paramètres Anki</h2>
+
+    <label>Nom du deck :</label>
+    <input type="text" id="deck" placeholder="Ex: Japonais" />
+
+    <label>Modèle de carte :</label>
+    <input type="text" id="model" placeholder="Ex: Basic" />
+
+    <label>Champ recto :</label>
+    <input type="text" id="front" placeholder="Ex: Front" />
+
+    <label>Champ verso :</label>
+    <input type="text" id="back" placeholder="Ex: Back" />
+
+    <button id="save">💾 Sauvegarder</button>
+    <p id="status"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
